@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Barber GemFelix</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" href="./public/Logobarbería.png">
+  <!-- Fuente estilizada opcional -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700;800&family=Fira+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+   
+ 
+</head>
+
+
+<body>
+  <!-- Encabezado -->
+  <header class="hero">
+    <div class="container brand">
+      <div class="brand__logo">
+        <div class="logo" aria-label="Icono de barbería">✂️</div>
+        <h1>Barber GemFelix</h1>
+      </div>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="container hero__content" id="inicio">
+      <div>
+        <h2 class="hero__title">Cortes modernos, tradición y estilo</h2>
+        <p class="hero__subtitle">En Barber GemFelix cuidamos cada detalle: precisión, confianza y un ambiente único para que te sientas como en casa.</p>
+        <a href="#contacto" class="btn">Reserva tu cita</a>
+        <span class="tag" style="margin-left:10px">Atendemos de 9:00 a 19:00</span>
+      </div>
+      <div class="hero__image" aria-label="Imagen de barbería">
+        <img src="./public/Logobarbería.png" alt="">
+      </div>
+    </div>
+  </header>
+
+  <!-- Sección de servicios -->
+  <section id="servicios" class="servicios" aria-label="Servicios de barbería">
+    <div class="container">
+      <h3 >Servicios destacados</h3>
+      <p style="color:#fffbfb;margin:0 0 20px">Ofrecemos cortes, afeitados y cuidado de la barba con productos de alta calidad.</p>
+
+      <div class="card-grid">
+        <article class="card">
+          <div class="card__icon" aria-hidden="true">💈</div>
+          <div class="card__title">Corte clásico</div>
+          <p class="card__desc">Corte tradicional con acabado limpio y estilo personalizado.</p>
+          <span class="tag">60 minutos</span>
+        </article>
+
+        <article class="card">
+          <div class="card__icon" aria-hidden="true">🪒</div>
+          <div class="card__title">Afeitado tradicional</div>
+          <p class="card__desc">Afeitado suave con navaja y linimento para una piel suave.</p>
+          <span class="tag">45 minutos</span>
+        </article>
+
+        <article class="card">
+          <div class="card__icon" aria-hidden="true">🧔</div>
+          <div class="card__title">Cuidado de barba</div>
+          <p class="card__desc">Definición, recorte y acondicionamiento para una barba impecable.</p>
+          <span class="tag">30-40 minutos</span>
+        </article>
+
+        <article class="card">
+          <div class="card__icon" aria-hidden="true">🎨</div>
+          <div class="card__title">Peinado y acabado</div>
+          <p class="card__desc">Modelado con productos de alta fijación para un look duradero.</p>
+          <span class="tag">20-25 minutos</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de galería -->
+  <section id="galeria" class="galeria" aria-label="Galería de trabajos" style="padding:0 0 40px;">
+    <div class="container">
+      <h3 style="font-size:28px;color: #fff;">Galería de resultados</h3>
+      <p style="color:#b6afaf;">Algunos de nuestros estilos recientes.</p>
+      <div class="galeria__grid">
+        <img src="./public/corte1.jpeg" alt="Corte moderno 1">
+        <img src="./public/corte2.jpeg" alt="Corte moderno 2">
+        <img src="./public/corte3.jpeg" alt="Barba cuidadosamente recortada">
+        <img src="./public/corte4.jpeg" alt="Peinado con estilo">
+        <img src="public/corte5.jpeg" alt="Estilo clásico">
+        <img src="./public/corte6.jpeg" alt="Detalle de afeitado">
+        <img src="./public/corte7.jpeg" alt="Detalle de afeitado">
+        <img src="./public/corte8.jpeg" alt="Detalle de afeitado">
+        <img src="./public/corte9.jpeg" alt="Detalle de afeitado">
+        <img src="./public/corte10.jpeg" alt="Detalle de afeitado">
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de contacto -->
+  <section id="contacto" class="contacto" aria-label="Formulario de contacto">
+    <div class="container" style="padding:40px 0 20px">
+      <h3 style="font-size:28px; color: #fff;">Reserva tu cita</h3>
+      <p style="color:#b8b0b0;">Completa el formulario y te responderemos lo antes posible.</p>
+
+      <form id="contactForm" autocomplete="off">
+        <div class="grid-2">
+          <div>
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+          </div>
+          <div>
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="Tu teléfono" required />
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div>
+            <label for="servicio">Tipo de servicio</label>
+            <select id="servicio" name="servicio" required>
+              <option value="" disabled selected>Selecciona un servicio</option>
+              <option>Corte clásico</option>
+              <option>Afeitado tradicional</option>
+              <option>Cuidado de barba</option>
+              <option>Peinado y acabado</option> 
+            </select>
+          </div>
+          <div>
+            <label for="fecha">Fecha</label>
+            <input type="date" id="fecha" name="fecha" required />
+          </div>
+        </div>
+
+        <div>
+          <label for="mensaje">Mensaje adicional</label>
+          <textarea id="mensaje" name="mensaje" placeholder="Dinos algo más (opcional)"></textarea>
+        </div>
+
+        <button type="submit" class="btn" style="width:fit-content">Enviar reserva</button>
+        <p id="formResponse" class="mensaje" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    © 2025 Barber GemFelix. Todos los derechos reservados.
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="app.js"></script>
+  <script src="animation.js"></script>
+ 
+</body>
+</html>
+</body>
+</html>
